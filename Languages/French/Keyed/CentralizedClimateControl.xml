@@ -15,7 +15,7 @@
   <CentralizedClimateControl.Producer.IntakeTemperature>Température d'admission : {0}</CentralizedClimateControl.Producer.IntakeTemperature>
   <CentralizedClimateControl.Producer.TargetTemperature>Température cible : {0}</CentralizedClimateControl.Producer.TargetTemperature>
   <CentralizedClimateControl.Producer.ConvertedTemperature>Température convertie : {0}</CentralizedClimateControl.Producer.ConvertedTemperature>
-  <CentralizedClimateControl.Producer.TemperatureArrow>Conversion : {0} (admission) ==&gt; {1} (sortie)</CentralizedClimateControl.Producer.TemperatureArrow>
+  <CentralizedClimateControl.Producer.TemperatureArrow>Conversion : {0} (admission) ==> {1} (sortie)</CentralizedClimateControl.Producer.TemperatureArrow>
   <CentralizedClimateControl.Producer.ExhaustBlocked>Sortie d'air bloquée</CentralizedClimateControl.Producer.ExhaustBlocked>
   <CentralizedClimateControl.Producer.IntakeBlocked>Admission d'air bloquée</CentralizedClimateControl.Producer.IntakeBlocked>
   <CentralizedClimateControl.Consumer.ConvertedTemperature>Température convertie : {0}</CentralizedClimateControl.Consumer.ConvertedTemperature>
